@@ -1,0 +1,7 @@
+{
+  "name": "bangladesh-now",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "icons": "node assets.mjs .." },
+  "dependencies": { "astronomy-engine": "^2.1.19", "leaflet": "1.9.4", "sharp": "^0.33.0" }
+}

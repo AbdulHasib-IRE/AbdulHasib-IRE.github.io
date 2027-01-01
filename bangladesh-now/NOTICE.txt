@@ -1,0 +1,95 @@
+Bangladesh Now bundles the following open-source work inside index.html.
+
+==== Leaflet 1.9.4 (map engine) ====
+BSD 2-Clause License
+
+Copyright (c) 2010-2023, Volodymyr Agafonkin
+Copyright (c) 2010-2011, CloudMade
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+==== Astronomy Engine (Sun, Moon and planet positions) ====
+MIT License, Copyright (c) 2019-2023 Don Cross. The full licence text is kept in index.html.
+https://github.com/cosinekitty/astronomy
+
+
+==== d3-celestial (star and constellation data, from the Hipparcos catalogue) ====
+https://github.com/ofrohn/d3-celestial
+Copyright (c) 2015, Olaf Frohn
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==== District and division outlines, bundled in index.html ====
+Source: Bangladesh Bureau of Statistics (BBS), published by OCHA ROAP as
+"Administrative boundaries of Bangladesh" on the Humanitarian Data Exchange
+(https://data.humdata.org/dataset/administrative-boundaries-of-bangladesh-as-of-2015),
+licence CC BY 3.0 IGO. Taken through geoBoundaries (gbOpen BGD ADM1 and ADM2):
+Runfola, D. et al. (2020) geoBoundaries: A global database of political administrative
+boundaries. PLoS ONE 15(4): e0231866. The shapes were simplified for the web; they are a
+drawing aid, not a legal statement of any boundary.
+
+==== District and division list, bundled in index.html ====
+English and Bangla names, BBS codes and headquarters coordinates for the 8 divisions and
+64 districts: https://github.com/nuhil/bangladesh-geocode, MIT License,
+Copyright (c) 2014 Nuhil Mehdy. That project combines BBS geocodes with its own collected data.
+
+==== Upazilas, in upazilas.json and index.html ====
+The list of 502 upazilas by district, their official Bangla names and their official websites are
+taken from the National Portal of Bangladesh, https://bangladesh.gov.bd/views/upazila-list, read on
+29 November 2026. Outlines and English names: Bangladesh Bureau of Statistics, published by OCHA ROAP
+(administrative boundaries as of 2015, 544 units), CC BY 3.0 IGO, through geoBoundaries (gbOpen BGD
+ADM3), simplified. 483 portal upazilas have an outline. 12 newer ones are marked at their
+headquarters, with coordinates and codes from github.com/nuhil/bangladesh-geocode (MIT). 7 have no
+position in open data and only link to their official website. The 61 remaining outlines are
+metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi.
+
+==== Star details, bundled in index.html ====
+HYG database v4.1 by David Nash (astronexus), CC BY-SA 4.0: distance, spectral type, luminosity and
+catalogue numbers for the 3,232 drawn stars. https://github.com/astronexus/HYG-Database
+
+==== District and upazila text and pictures, loaded at run time ====
+Wikipedia page summaries (CC BY-SA 4.0) and their lead pictures from Wikimedia Commons; each picture
+links to its own file page for author and licence.
+
+==== Live data and imagery, loaded at run time ====
+Weather: Open-Meteo (https://open-meteo.com), CC BY 4.0. Open-Meteo serves the forecast
+models of national weather services (among them ECMWF, NOAA and DWD). These are model
+values on a grid, not readings from Bangladesh Meteorological Department stations.
+Second weather source, used only when Open-Meteo does not answer: MET Norway
+(Norwegian Meteorological Institute, https://api.met.no), Locationforecast 2.0, CC BY 4.0 / NLOD 2.0.
+Air quality: Copernicus Atmosphere Monitoring Service (CAMS) global model, through Open-Meteo.
+Model estimates, not Department of Environment monitoring stations.
+Satellite imagery: Esri World Imagery (Esri, Maxar, Earthstar Geographics).
+Earthquakes: U.S. Geological Survey.
+Space station position: wheretheiss.at.
+Fonts: Anek Bangla and Tiro Bangla, SIL Open Font License, served by Google Fonts.
